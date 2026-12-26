@@ -1,0 +1,1 @@
+console.warn = window.__warn; delete window.__warn;
